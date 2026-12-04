@@ -59,4 +59,4 @@ The included workflow (`.github/workflows/pages.yml`) automatically deploys the 
 
 ## License
 
-GPL-3.0
+GPL-3.0 
